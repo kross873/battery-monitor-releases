@@ -49,4 +49,11 @@ This repository hosts official binary releases and update files.
 
 ---
 
-Made by [kross873](https://github.com/kross873).
+Made by [domovoi](https://github.com/kross873).
+
+## Follow the developer
+
+Battery Monitor is developed by **domovoi**. Follow development updates, animated dev stories and other independent projects:
+
+- [TikTok — @domovoi.dev](https://www.tiktok.com/@domovoi.dev)
+- [Patreon — domovoi](https://www.patreon.com/domovoi_dev)
